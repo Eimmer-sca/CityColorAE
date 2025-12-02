@@ -1,0 +1,7 @@
+# VS 临时文件
+bin/
+obj/
+.vs/
+# OS 垃圾
+Thumbs.db
+*.user
